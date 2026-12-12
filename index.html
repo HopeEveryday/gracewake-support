@@ -56,7 +56,7 @@
     </section>
     <section class="report-guide" aria-labelledby="report-title"><h2 id="report-title" data-text="reportTitle">提交问题时，请附上</h2><ol><li data-text="report1">App 版本与 iOS 版本，可在 App「设置 → 关于」及系统设置中查看。</li><li data-text="report2">出现问题前的操作步骤、预期结果和实际结果。</li><li data-text="report3">完整错误提示；如需截图，请先遮盖私人信息。</li></ol></section>
   </main>
-  <footer><div class="wrap footer-inner"><div><p data-text="footer">Gracewake · 每日会主 / 每日會主</p><p class="updated" data-text="updated">支持页面更新于 2026 年 12 月 11 日</p></div><div class="footer-links"><a href="https://github.com/HopeEveryday/gracewake-support/issues" data-text="issueLink">问题反馈</a><a href="https://github.com/HopeEveryday/gracewake-support" data-text="repoLink">支持仓库</a></div></div></footer>
+  <footer><div class="wrap footer-inner"><div><p data-text="footer">Gracewake · 每日会主 / 每日會主</p><p class="updated" data-text="updated">支持页面更新于 2026 年 12 月 11 日</p></div><div class="footer-links"><a href="privacy.html" data-notice="privacy.html">隐私政策</a><a href="licenses.html" data-notice="licenses.html">版权与许可</a><a href="https://github.com/HopeEveryday/gracewake-support/issues" data-text="issueLink">问题反馈</a><a href="https://github.com/HopeEveryday/gracewake-support" data-text="repoLink">支持仓库</a></div></div></footer>
   <script>
     const content = {
       'zh-Hans': {title:'支持与帮助 · Gracewake 每日会主',skip:'跳到主要内容',eyebrow:'每日会主 · 官方支持',heading:'支持与帮助',intro:'关于读经、会主记录与 iCloud 同步，在这里找到帮助。',tagline:'安静，亲近主。Be still. Draw near.',contactTitle:'联系支持',contactBody:'遇到问题，或希望提出建议？请通过 GitHub Issues 联系开发者。已有问题也可以在同一工单中继续补充。',contactAction:'提交问题或建议',loginNote:'提交和跟进问题需要登录 GitHub；浏览已有问题无需登录。',privacyTitle:'反馈公开可见，请保护你的私人内容。',privacyBody:'请勿上传会主正文、祷告内容、Apple 账户、密码或验证码。截图前请遮盖私人信息。只需描述操作步骤和错误提示。',faqTitle:'常见问题',allIssues:'查看已有问题',q1:'会主记录保存在什么地方？',a1:'记录会先保存在本机，供离线使用。iCloud 同步可用且完成后，你的私人 iCloud 中也会保存同步副本。可在 App「设置 → 同步」查看当前账户、同步状态和上次成功同步时间；部分旧版本需要手动开启同步。',a1b:'未完成同步的修改可能只存在本机。若遇到记录或同步问题，请先保留当前 App 与本机数据，并通过工单联系支持。',q2:'更换设备或更新后，怎样恢复记录？',a2:'在原设备确认 iCloud 同步成功，再在新设备使用同一 Apple 账户，进入 App 检查同步状态。已成功同步的记录可从该账户的私人 iCloud 恢复。正常更新请直接覆盖安装，数据格式的兼容性仍需随每次版本更新验证。',a2b:'如果记录暂未出现，请检查 iCloud 账户、网络、可用储存空间和同步提示，再尝试「立即同步」。先保留现有安装；删除 App 会让未同步的本机记录面临丢失风险。',q3:'没有网络或没有登录 iCloud，可以使用吗？',a3:'可以。App 内置的经文阅读、会主回应、本机回顾和打卡可离线使用。跨设备同步、好友与小组功能需要 iCloud 和网络。离线新增内容先保存在本机；同步未被暂停时，恢复连接并打开 App 后会继续尝试同步。',q4:'怎样调整读经计划、译本和字体？',a4:'首次使用可选择推荐起点，也可自行选择书卷和章节。之后可在设置中的「读经计划」和「译本」调整；阅读时轻点经文页面显示工具栏，再调整字体、字号、行距、边距、背景或对照阅读。',q5:'提醒、照片或天气功能为什么没有生效？',a5:'每日提醒需要本设备的通知授权，并受系统专注模式等设置影响。海报仅在保存到相册时申请添加照片权限。小岛天气需要定位授权和网络；拒绝定位时仍可按本地时间显示场景。系统授权需在每台设备单独设置，无法通过 iCloud 代为授予。',q6:'我的会主内容会自动向好友或小组公开吗？',a6:'私人 iCloud 同步用于你自己的设备。好友和小组分享是独立操作：加入小组、公开活动状态以及分享会主内容，均由你主动选择。遇到邀请或访问问题时，请在工单中提供错误提示，不要公开分享链接、邀请凭证或私人内容。',reportTitle:'提交问题时，请附上',report1:'App 版本与 iOS 版本，可在 App「设置 → 关于」及系统设置中查看。',report2:'出现问题前的操作步骤、预期结果和实际结果。',report3:'完整错误提示；如需截图，请先遮盖私人信息。',footer:'Gracewake · 每日会主 / 每日會主',updated:'支持页面更新于 2026 年 12 月 11 日',issueLink:'问题反馈',repoLink:'支持仓库'},
@@ -66,6 +66,11 @@
     function setLanguage(lang){
       if(!content[lang])lang='en';
       document.documentElement.lang=lang;document.title=content[lang].title;
+      const notices={'en':['Privacy Policy','Copyright & Licenses'],'zh-Hans':['隐私政策','版权与许可'],'zh-Hant':['隱私權政策','版權與授權']};
+      document.querySelectorAll('[data-notice]').forEach((link,index)=>{
+        link.textContent=notices[lang][index];
+        link.href=link.dataset.notice+'?lang='+lang;
+      });
       document.querySelectorAll('[data-text]').forEach(el=>{el.textContent=content[lang][el.dataset.text]});
       document.querySelectorAll('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===lang)));
       const body=lang==='en'?'## What happened?\n\n## Steps to reproduce\n1. \n\n## Expected result\n\n## App version and iOS version\n\nPlease do not include private journal entries, prayers, Apple Account details, passwords, or verification codes.':lang==='zh-Hant'?'## 遇到什麼問題？\n\n## 操作步驟\n1. \n\n## 預期結果\n\n## App 版本與 iOS 版本\n\n請勿提交私人會主、禱告、Apple 帳號、密碼或驗證碼。':'## 遇到了什么问题？\n\n## 操作步骤\n1. \n\n## 预期结果\n\n## App 版本与 iOS 版本\n\n请勿提交私人会主、祷告、Apple 账户、密码或验证码。';
