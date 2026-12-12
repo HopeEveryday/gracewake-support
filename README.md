@@ -1,4 +1,4 @@
-# Gracewake Support · 每日会主支持页面
+# Gracewake Support
 
 Public support site for Gracewake (每日会主 / 每日會主), an iOS Bible reading and devotion app.
 
